@@ -165,6 +165,60 @@ class OrbitCanvas(tk.Canvas):
         self.create_oval(cx - nucleus, cy - nucleus, cx + nucleus, cy + nucleus, fill="#D7F7FF", outline=color, width=2)
 
 
+class ModuleRing(ctk.CTkFrame):
+    """Interactive home ring inspired by Jarvis' spatial module interface."""
+
+    MODULES = (
+        ("Belinda", "◌", "Assistant"),
+        ("Finance", "◈", "Accounts"),
+        ("Calendar", "□", "Schedule"),
+        ("Exercise", "◉", "Health"),
+    )
+
+    def __init__(self, master: object, select: Callable[[str], None]) -> None:
+        super().__init__(master, height=410, fg_color="transparent", corner_radius=0)
+        self.pack_propagate(False)
+        self._select = select
+        self.canvas = OrbitCanvas(self)
+        self.canvas.place(relx=0, rely=0, relwidth=1, relheight=1)
+        self.core = ctk.CTkButton(
+            self,
+            text="JARVIS\n\nSYSTEM ONLINE",
+            font=(THEME.font, 15, "bold"),
+            text_color=THEME.blue,
+            fg_color="#0B2341",
+            hover_color="#10365D",
+            corner_radius=140,
+            width=196,
+            height=196,
+            border_width=1,
+            border_color=THEME.blue_dim,
+            command=lambda: self._select("Belinda"),
+        )
+        self.core.place(relx=.5, rely=.5, anchor="center")
+        self._cards: list[ctk.CTkButton] = []
+        positions = ((.5, .12), (.87, .5), (.5, .88), (.13, .5))
+        for (name, icon, _), (x, y) in zip(self.MODULES, positions, strict=True):
+            button = ctk.CTkButton(
+                self,
+                text=f"{icon}\n{name.upper()}",
+                font=(THEME.font, 11, "bold"),
+                width=118,
+                height=86,
+                corner_radius=20,
+                fg_color=THEME.glass,
+                hover_color=THEME.glass_hover,
+                border_width=1,
+                border_color="#234669",
+                command=lambda name=name: self._select(name),
+            )
+            button.place(relx=x, rely=y, anchor="center")
+            self._cards.append(button)
+
+    def draw(self, phase: float, state: str) -> None:
+        self.canvas.draw(phase, state)
+
+
 class AnimatedCard(GlassPanel):
     """Standard module card used for status and execution surfaces."""
 
