@@ -1,0 +1,14 @@
+{
+  "mode": "CREATOR",
+  "provider": "gemini",
+  "blender_port": 5000,
+  "memory_location": "/Users/jasonscoble/Documents/AI Creative Assistant/AI Blender Assistant/v2/conversations/memory.json",
+  "wake_phrase": "jarvis",
+  "voice_enabled": true,
+  "theme": "dark",
+  "window_geometry": "1120x760",
+  "panel_layout": "command-center",
+  "glass_opacity": 0.92,
+  "orb_size": 250,
+  "borderless": false
+}

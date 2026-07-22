@@ -1,0 +1,7 @@
+{
+  "name": "spaceship",
+  "type": "environment",
+  "dimensions": "16x10x5",
+  "material": "metal, glass, holographic",
+  "style": "sci-fi"
+}

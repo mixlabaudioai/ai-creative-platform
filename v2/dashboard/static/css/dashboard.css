@@ -1,0 +1,24 @@
+.dashboard-shell { display: flex; min-height: 100vh; background: #07111f; color: #f7f7f7; }
+.sidebar { width: 280px; padding: 24px; background: rgba(7,17,31,0.95); border-right: 1px solid rgba(255,255,255,0.12); }
+.brand { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; }
+.nav-list { list-style: none; padding: 0; margin: 0 0 20px; }
+.nav-list li { padding: 8px 0; color: #8fb7ff; }
+.nav-list li.active { color: #ffffff; font-weight: 600; }
+.status-card, .chat-card, .info-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+.main-panel { flex: 1; padding: 24px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.card-heading { display: flex; justify-content: space-between; align-items: center; }
+.thinking-indicator { color: #9fd4ff; font-size: .85rem; }
+.thinking-indicator.active { color: #fbbf24; }
+.panel-copy { color: #b9c7dc; font-size: .9rem; margin-bottom: 14px; }
+.status-card select { width: 100%; padding: 8px; border-radius: 8px; background: #081527; color: #fff; border: 1px solid #3b5678; }
+.pill { background: #183963; color: #9fd4ff; padding: 8px 12px; border-radius: 999px; }
+.content-grid { display: grid; gap: 16px; grid-template-columns: 2fr 1fr; }
+.conversation-history { min-height: 260px; max-height: 360px; overflow: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.message { padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,0.1); }
+.message.user { background: #1c3b58; }
+.message.assistant { background: #295b3c; }
+.chat-form { display: flex; gap: 8px; }
+.chat-form input { flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid #3b5678; background: #081527; color: #fff; }
+.chat-form button { padding: 10px 14px; border-radius: 10px; border: 0; background: #3d7eff; color: #fff; }
+.event-log { white-space: pre-wrap; font-size: .9rem; min-height: 140px; }

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="dashboard-shell">
+  <aside class="sidebar">
+    <div class="brand">AI Blender Assistant</div>
+    <ul class="nav-list">
+      <li class="active">Chat</li>
+      <li>Blender</li>
+      <li>Memory</li>
+      <li>Tools</li>
+    </ul>
+    <div class="status-card">
+      <h3>System diagnostics</h3>
+      <p id="jarvis-status">Starting…</p>
+      <p id="blender-status">Blender: checking…</p>
+      <p id="memory-status">Memory: checking…</p>
+      <p id="voice-status">Voice: checking…</p>
+    </div>
+    <div class="status-card">
+      <h3>Assistant mode</h3>
+      <select id="mode-selector"><option>QUICK</option><option selected>CREATOR</option><option>DIRECTOR</option></select>
+      <p id="wake-status">Wake phrase: Jarvis</p>
+    </div>
+  </aside>
+  <main class="main-panel">
+    <header class="topbar">
+      <div>
+        <h1>Creative Command Center</h1>
+        <p>Conversational Blender control and AI assistance.</p>
+      </div>
+      <div class="pill" id="tool-count">Tools: 0</div>
+    </header>
+    <section class="content-grid">
+      <div class="chat-card">
+        <div class="card-heading"><h2>Conversation</h2><span id="thinking-indicator" class="thinking-indicator">Ready</span></div>
+        <div id="conversation-history" class="conversation-history"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="message-input" name="message" placeholder="Tell Jarvis what to create…" />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+      <div class="info-card">
+        <h2>Current project</h2>
+        <div id="project-state" class="panel-copy">No project yet.</div>
+        <h2>Scene planning</h2>
+        <ul id="scene-state"></ul>
+        <h2>Execution timeline</h2>
+        <ul id="execution-state"></ul>
+        <h2>Memory</h2>
+        <div id="memory-state" class="panel-copy">No memory loaded.</div>
+        <h2>Diagnostics</h2>
+        <pre id="event-log" class="event-log">No events yet.</pre>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="/static/js/dashboard.js"></script>
+{% endblock %}

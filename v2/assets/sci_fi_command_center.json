@@ -1,0 +1,21 @@
+{
+  "name": "sci_fi_command_center",
+  "objects": [
+    "console",
+    "screens",
+    "chairs",
+    "walls"
+  ],
+  "materials": [
+    "metal",
+    "glass",
+    "holographic"
+  ],
+  "lighting": [
+    "cool white rim light",
+    "ambient glow"
+  ],
+  "camera": {
+    "shot": "hero shot"
+  }
+}

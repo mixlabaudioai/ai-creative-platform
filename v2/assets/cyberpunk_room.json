@@ -1,0 +1,21 @@
+{
+  "name": "cyberpunk_room",
+  "objects": [
+    "desk",
+    "computer",
+    "chair",
+    "windows"
+  ],
+  "materials": [
+    "metal",
+    "glass",
+    "neon"
+  ],
+  "lighting": [
+    "neon_blue",
+    "neon_red"
+  ],
+  "camera": {
+    "shot": "wide cinematic"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "office",
+  "type": "interior",
+  "dimensions": "8x6x3",
+  "material": "wood, glass, steel",
+  "style": "modern"
+}

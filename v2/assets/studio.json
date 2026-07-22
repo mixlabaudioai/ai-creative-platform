@@ -1,0 +1,7 @@
+{
+  "name": "studio",
+  "type": "interior",
+  "dimensions": "10x8x4",
+  "material": "concrete, steel, glass",
+  "style": "industrial"
+}

@@ -1,0 +1,167 @@
+# ==========================================
+# AI Creative Platform / AI Blender Assistant
+# ==========================================
+
+############################
+# Environment Variables
+############################
+
+.env
+.env.*
+*.env
+
+# Keep template env files
+!.env.example
+!**/.env.example
+
+
+############################
+# Python
+############################
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+*.egg-info/
+.eggs/
+
+############################
+# Virtual Environments
+############################
+
+venv/
+.venv/
+ENV/
+env/
+
+
+############################
+# Node / React / Vite
+############################
+
+node_modules/
+
+dist/
+build/
+.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+############################
+# VS Code
+############################
+
+.vscode/
+.history/
+
+
+############################
+# macOS
+############################
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+Icon?
+
+._*
+
+.Spotlight-V100
+.Trashes
+
+
+############################
+# JetBrains
+############################
+
+.idea/
+
+
+############################
+# Logs
+############################
+
+logs/
+*.log
+
+
+############################
+# Runtime
+############################
+
+*.pid
+*.seed
+*.pid.lock
+
+
+############################
+# Blender
+############################
+
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+
+############################
+# Temporary Files
+############################
+
+tmp/
+temp/
+.cache/
+
+
+############################
+# Python Bytecode Anywhere
+############################
+
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+
+############################
+# Frontend
+############################
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+
+############################
+# Backend
+############################
+
+v1/__pycache__/
+v2/__pycache__/
+
+
+############################
+# Secrets
+############################
+
+v1/.env
+v2/.env
+frontend/.env
+
+############################
+# OS
+############################
+
+Thumbs.db

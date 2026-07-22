@@ -1,0 +1,1 @@
+"""Finance extension namespace."""

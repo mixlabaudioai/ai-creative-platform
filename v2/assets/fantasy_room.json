@@ -1,0 +1,7 @@
+{
+  "name": "fantasy_room",
+  "type": "interior",
+  "dimensions": "8x8x4",
+  "material": "stone, wood, fabric",
+  "style": "medieval"
+}
